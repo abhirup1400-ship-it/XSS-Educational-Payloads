@@ -1,10 +1,42 @@
 # XSS-Educational-Payloads
-## ⚠️ Legal & Educational Disclaimer
 
-**For Educational and Research Purposes Only.**
+Markdown
+## ⚖️ Legal Notice & Educational Disclaimer
 
-⚖️ Legal Notice & Educational Disclaimer1. Compliance with GitHub Acceptable Use PolicyIn strict accordance with the GitHub Active Malware or Exploits Policy, this repository hosts dual-use security content intended strictly for vulnerability research, educational exercises, and defensive auditing. It is not designed, hosted, or intended to support malware delivery or active cyberattack campaigns.2. Mandatory Authorization RequirementsPermission Enforced: The Cross-Site Scripting (XSS) payloads provided here must only be deployed on websites and systems where you have explicit, prior written permission from the system owner.Authorized Scopes: Testing must be strictly limited to designated sandbox environments, authorized local networks, or within active, legally binding bug bounty program boundaries (e.g., target scopes on HackerOne or Bugcrowd).Illegal Deployment: Unauthorized use of these payloads against arbitrary third parties is strictly illegal and may constitute a criminal violation under global cyber-crime laws.3. Absolute Limitation of Liability (No Author Responsibility)Zero Liability: The Author and contributors assume absolutely zero responsibility or liability for any illegal misuse, damage, server downtime, data modification, or consequences resulting from the execution of code found within this repository.Provided "AS IS": All payloads and educational materials are provided solely on an "AS IS" basis, completely devoid of express or implied warranties of any kind.User Indemnification: By downloading, cloning, copying, or testing any scripts from this repository, you explicitly agree to indemnify the Author and accept 100% individual accountability for your own actions and local legal obligations.
+### 1. GitHub Acceptable Use Compliance
+In alignment with the [GitHub Active Malware or Exploits Policy](https://github.com), this repository contains **dual-use security resources** hosted exclusively for academic study, vulnerability research, and defensive development. It is completely prohibited to use these materials as an active delivery vehicle for malware or malicious exploits.
 
+### 2. Mandatory Authorization & Scope
+* **Explicit Permission Required:** These payloads must **only** be executed on applications where you have obtained express, prior written authorization from the infrastructure owner.
+* **Approved Testing Grounds:** Usage must be confined strictly to isolated local labs (e.g., Docker containers), dedicated training environments, or explicitly defined scopes within certified bug bounty programs.
+
+### 3. Absolute Exclusion of Liability
+* **Zero Author Responsibility:** The Author and contributors assume **no liability and zero accountability** for any misuse, unintended operational disruption, data modification, or legal consequences resulting from this repository.
+* **Provided "AS IS":** All scripts are provided on an "AS IS" basis without warranties of any kind. 
+* **User Indemnification:** By interacting with this repository, you accept 100% individual responsibility for your actions and confirm total compliance with your local and international cybersecurity laws.
+
+***
+
+## 📁 Repository Structure
+
+```text
+├── README.md              # Documentation, Legal Notice, and Usage Guide
+├── LICENSE                # Open-source MIT License
+├── 01_Reflected/          # Payloads for URL-parameter and input reflection
+├── 02_Stored/             # Payloads optimized for persistent database testing
+└── 03_DOM_Based/          # Payloads targeting client-side sink vulnerabilities
+```
+
+## 🛠️ Safe Testing Best Practices
+
+To ensure safe, ethical, and legal security research, always adhere to the following workflow:
+* **Isolate Your Code:** Run vulnerable target web applications inside localized `localhost` or containerized environments.
+* **Verify Scopes:** Double-check your target boundaries on platform portals like HackerOne or Bugcrowd before hitting execute.
+* **Log Everything:** Keep precise logs of your testing actions to remain transparent and compliant with security rules of engagement.
+
+## 📝 License
+
+This project is licensed under the [MIT License](LICENSE) — see the LICENSE file for details. Educational distribution and defensive utility are permitted under open-source compliance guidelines.
 Always practice security testing inside authorized environments, such as local labs or official bug bounty programs.
 
 
